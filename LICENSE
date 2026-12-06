@@ -1,0 +1,22 @@
+Copyright (c) 2026 König Launcher project. All rights reserved.
+Unless a separate license or notice says otherwise, the original source code,
+documentation, and other original materials in this repository are owned by
+the König Launcher project and are provided without a license for reuse.
+No permission is granted to copy, modify, adapt, publish, distribute,
+sublicense, or create derivative works from those materials, in source or
+binary form, without prior written permission from the copyright holder.
+You may view this repository on its hosting service subject to that service's
+terms; that permission does not grant other rights to the materials.
+As a limited exception, end users are permitted to download, install, and
+execute official precompiled release packages (such as .deb and .pkg.tar.zst
+files) distributed directly by the copyright holder through the official
+GitHub Releases page, strictly for personal, non-commercial use. This
+exception does not grant permission to redistribute, mirror, modify, or
+repackage those binaries.
+This notice does not cover third-party software, game content, trademarks,
+logos, artwork, music, or other materials included with or referenced by the
+project. Those remain subject to their respective owners' terms and licenses.
+In particular, this notice does not grant rights to Minecraft, Forge, Qt,
+FFmpeg, or any other third-party product or mark.
+The original materials are provided "as is", without warranty of any kind, to
+the extent permitted by applicable law.
